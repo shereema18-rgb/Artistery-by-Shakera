@@ -1,0 +1,54 @@
+body{
+background:black;
+color:white;
+font-family:Arial, sans-serif;
+}
+
+
+.logo{
+color:#d4af37!important;
+font-family:'Great Vibes', cursive;
+font-size:40px;
+}
+
+
+h2{
+color:#d4af37;
+font-family:'Great Vibes', cursive;
+font-size:45px;
+}
+
+
+.gold{
+color:#d4af37;
+}
+
+
+.card{
+background:#111;
+color:white;
+border:1px solid #d4af37;
+}
+
+
+.btn-gold{
+background:#d4af37;
+color:black;
+}
+
+
+.btn-gold:hover{
+background:white;
+}
+@keyframes fall{
+
+0%{
+transform:translateY(0) rotate(0deg);
+}
+
+
+100%{
+transform:translateY(100vh) rotate(360deg);
+}
+
+}
